@@ -1,0 +1,23 @@
+{
+    "model_version": "1.0",
+    "selected_model": "Random Forest",
+    "test_metrics": {
+        "Model": "Random Forest",
+        "Accuracy": 0.7587,
+        "Precision": 0.5333,
+        "Recall": 0.7273,
+        "F1": 0.6154,
+        "ROC_AUC": 0.8318
+    },
+    "test_confusion_matrix": [
+        [
+            797,
+            238
+        ],
+        [
+            102,
+            272
+        ]
+    ],
+    "candidate_promoted": true
+}

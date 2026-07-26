@@ -1,0 +1,13 @@
+{
+  "number_of_requests": 100,
+  "average_latency_ms": 166.46,
+  "p95_latency_ms": 253.37,
+  "minimum_latency_ms": 86.34,
+  "maximum_latency_ms": 330.42,
+  "throughput_requests_per_second": 6.01,
+  "failed_requests": 0,
+  "error_rate_percent": 0.0,
+  "p95_latency_target_ms": 200,
+  "target_met": false,
+  "test_environment": "Google Colab using FastAPI TestClient"
+}

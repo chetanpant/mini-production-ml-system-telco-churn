@@ -1,0 +1,22 @@
+{
+    "batch_type": "Simulated production batch using test data",
+    "number_of_records": 1409,
+    "monitoring_status": "PASS",
+    "data_quality": {
+        "status": "PASS",
+        "missing_required_columns": [],
+        "missing_values": 0,
+        "duplicate_customer_ids": 0,
+        "invalid_tenure_values": 0,
+        "invalid_monthly_charges": 0,
+        "invalid_total_charges": 0,
+        "invalid_contract_values": 0
+    },
+    "contract_drift": {
+        "reference_month_to_month_percent": 54.83,
+        "current_month_to_month_percent": 55.78,
+        "difference_percentage_points": 0.96,
+        "drift_threshold_percentage_points": 10,
+        "drift_detected": false
+    }
+}

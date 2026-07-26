@@ -1,0 +1,19 @@
+{
+    "model_version": "1.0",
+    "system_thresholds": {
+        "maximum_p95_latency_ms": 200,
+        "maximum_api_error_rate_percent": 5
+    },
+    "data_thresholds": {
+        "maximum_contract_drift_percentage_points": 10
+    },
+    "model_thresholds": {
+        "minimum_roc_auc": 0.8,
+        "minimum_recall": 0.65
+    },
+    "retraining_policy": {
+        "minimum_new_labelled_records": 500,
+        "automatic_model_promotion": false,
+        "approval_required": true
+    }
+}
